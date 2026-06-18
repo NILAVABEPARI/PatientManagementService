@@ -1,0 +1,12 @@
+### Updates and existig patient
+PUT localhost:4501/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "name": "John Doe updated",
+  "email": "john.doe@example.com",
+  "address": "123 Main St, Springfield",
+  "dateOfBirth": "2024-01-12"
+}
+
+###

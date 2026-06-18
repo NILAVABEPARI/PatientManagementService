@@ -1,0 +1,13 @@
+### Creates a new patient entity
+POST localhost:4501/patients
+Content-Type: application/json
+
+{
+  "name": "Nilava Bepari Kafka test",
+  "email": "kafka_test@email.com",
+  "address": "Alladi",
+  "dateOfBirth": "2000-07-23",
+  "registeredDate": "2024-11-30"
+}
+
+###

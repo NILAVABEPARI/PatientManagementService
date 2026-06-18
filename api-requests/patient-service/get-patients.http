@@ -1,0 +1,6 @@
+### GET request to get all patients
+#GET http://localhost:4501/patients
+# the path and port is changed after the api gateway is created
+GET http://localhost:4504/api/patients
+Authorization: Bearer {{token}}
+###
